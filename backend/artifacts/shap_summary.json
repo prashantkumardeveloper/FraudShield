@@ -1,0 +1,153 @@
+{
+  "model_name": "XGBoost",
+  "explainer_type": "TreeExplainer",
+  "sample_size": 400,
+  "base_value": -1.28239,
+  "note": "SHAP values represent model-based feature contributions to predicted log-odds/probability and must not be interpreted as standalone proof of fraud.",
+  "global_importance": [
+    {
+      "feature": "device_trust_score",
+      "mean_abs_shap": 1.44983,
+      "mean_shap": -1.22746,
+      "direction_tendency": "decreases_risk"
+    },
+    {
+      "feature": "amount_to_avg_ratio",
+      "mean_abs_shap": 1.29917,
+      "mean_shap": -1.01017,
+      "direction_tendency": "decreases_risk"
+    },
+    {
+      "feature": "merchant_risk_score",
+      "mean_abs_shap": 1.15035,
+      "mean_shap": -0.85574,
+      "direction_tendency": "decreases_risk"
+    },
+    {
+      "feature": "international_txn",
+      "mean_abs_shap": 1.00038,
+      "mean_shap": -0.68723,
+      "direction_tendency": "decreases_risk"
+    },
+    {
+      "feature": "txn_count_24h",
+      "mean_abs_shap": 0.74884,
+      "mean_shap": -0.60115,
+      "direction_tendency": "decreases_risk"
+    },
+    {
+      "feature": "is_night_txn",
+      "mean_abs_shap": 0.72015,
+      "mean_shap": -0.44016,
+      "direction_tendency": "decreases_risk"
+    },
+    {
+      "feature": "untrusted_cnp_flag",
+      "mean_abs_shap": 0.69407,
+      "mean_shap": -0.667,
+      "direction_tendency": "decreases_risk"
+    },
+    {
+      "feature": "card_present",
+      "mean_abs_shap": 0.63747,
+      "mean_shap": -0.4563,
+      "direction_tendency": "decreases_risk"
+    },
+    {
+      "feature": "time_since_last_txn_mins",
+      "mean_abs_shap": 0.62528,
+      "mean_shap": -0.54305,
+      "direction_tendency": "decreases_risk"
+    },
+    {
+      "feature": "velocity_km_per_min",
+      "mean_abs_shap": 0.58043,
+      "mean_shap": -0.4065,
+      "direction_tendency": "decreases_risk"
+    },
+    {
+      "feature": "amount",
+      "mean_abs_shap": 0.50913,
+      "mean_shap": -0.34066,
+      "direction_tendency": "decreases_risk"
+    },
+    {
+      "feature": "distance_from_home_km",
+      "mean_abs_shap": 0.34893,
+      "mean_shap": -0.16938,
+      "direction_tendency": "decreases_risk"
+    },
+    {
+      "feature": "merchant_category_financial",
+      "mean_abs_shap": 0.25767,
+      "mean_shap": -0.10348,
+      "direction_tendency": "decreases_risk"
+    },
+    {
+      "feature": "hour_of_day",
+      "mean_abs_shap": 0.24967,
+      "mean_shap": -0.17351,
+      "direction_tendency": "decreases_risk"
+    },
+    {
+      "feature": "merchant_category_gaming",
+      "mean_abs_shap": 0.19447,
+      "mean_shap": -0.14316,
+      "direction_tendency": "decreases_risk"
+    },
+    {
+      "feature": "distance_from_last_txn_km",
+      "mean_abs_shap": 0.13593,
+      "mean_shap": -0.07268,
+      "direction_tendency": "decreases_risk"
+    },
+    {
+      "feature": "merchant_category_restaurant",
+      "mean_abs_shap": 0.12611,
+      "mean_shap": -0.07128,
+      "direction_tendency": "decreases_risk"
+    },
+    {
+      "feature": "merchant_category_grocery",
+      "mean_abs_shap": 0.12464,
+      "mean_shap": -0.08629,
+      "direction_tendency": "decreases_risk"
+    },
+    {
+      "feature": "merchant_category_travel",
+      "mean_abs_shap": 0.10414,
+      "mean_shap": -0.05617,
+      "direction_tendency": "decreases_risk"
+    },
+    {
+      "feature": "merchant_category_digital_goods",
+      "mean_abs_shap": 0.09799,
+      "mean_shap": -0.05313,
+      "direction_tendency": "decreases_risk"
+    },
+    {
+      "feature": "merchant_category_retail",
+      "mean_abs_shap": 0.09652,
+      "mean_shap": -0.06287,
+      "direction_tendency": "decreases_risk"
+    },
+    {
+      "feature": "amount_log",
+      "mean_abs_shap": 0.06252,
+      "mean_shap": -0.03998,
+      "direction_tendency": "decreases_risk"
+    },
+    {
+      "feature": "high_amount_ratio_flag",
+      "mean_abs_shap": 0.02103,
+      "mean_shap": -0.01619,
+      "direction_tendency": "decreases_risk"
+    },
+    {
+      "feature": "merchant_category_electronics",
+      "mean_abs_shap": 0.01932,
+      "mean_shap": -0.01394,
+      "direction_tendency": "decreases_risk"
+    }
+  ]
+}
