@@ -272,7 +272,7 @@ export default function DashboardPage() {
 
           {/* Category Distribution + Recent Suspicious */}
           <div className="grid gap-6 lg:grid-cols-3">
-            <Card>
+            <Card className="min-w-0">
               <CardHeader>
                 <CardTitle>Volume by Merchant Category</CardTitle>
                 <CardDescription>Total vs. flagged transactions per vertical</CardDescription>
@@ -304,7 +304,7 @@ export default function DashboardPage() {
               </CardContent>
             </Card>
 
-            <Card className="lg:col-span-2">
+            <Card className="min-w-0 lg:col-span-2">
               <CardHeader className="flex flex-row items-center justify-between">
                 <div>
                   <CardTitle>Recent Suspicious Transactions</CardTitle>

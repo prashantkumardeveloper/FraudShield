@@ -4,6 +4,8 @@
 
 **Intelligent financial transaction risk scoring powered by leakage-free SMOTE preprocessing, XGBoost, FastAPI, SHAP Explainable AI, and a modern Next.js SaaS analytics dashboard.**
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-black?style=for-the-badge&logo=vercel)](https://fraudshield-sooty.vercel.app)
+[![API Docs](https://img.shields.io/badge/API%20Docs-Swagger%20UI-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)](https://fraudshield-api-dusky.vercel.app/docs)
 ![Next.js](https://img.shields.io/badge/Next.js-15%20(App%20Router)-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
@@ -15,6 +17,20 @@
 ![MongoDB](https://img.shields.io/badge/MongoDB-PyMongo-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
 </div>
+
+---
+
+## 🚀 Live Demo
+
+**FraudShield is live!**
+
+Experience the deployed application:
+
+[**Visit FraudShield – Live Application**](https://fraudshield-sooty.vercel.app)
+
+- **Frontend:** https://fraudshield-sooty.vercel.app
+- **Backend API:** https://fraudshield-api-dusky.vercel.app
+- **API Documentation:** https://fraudshield-api-dusky.vercel.app/docs
 
 ---
 
